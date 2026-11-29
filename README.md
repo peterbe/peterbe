@@ -9,6 +9,9 @@ Latest silly side project: [Spot the Difference](https://spot-the-difference.pet
 ## Recent personal blog posts
 
 <!-- blog posts -->
+[Photo: **Feeding lemurs at The Haven Zoo**](https://www.peterbe.com/plog/feeding-lemurs-at-the-haven-zoo)<br>
+November 28, 2026 &middot;  0 comments
+
 [**clorb - CLI command to clone OrbStack VMs**](https://www.peterbe.com/plog/clorb)<br>
 November 22, 2026 &middot; [macOS](https://www.peterbe.com/oc-macOS), [Bun](https://www.peterbe.com/oc-Bun), [Linux](https://www.peterbe.com/oc-Linux) 0 comments
 
@@ -35,7 +38,4 @@ September 30, 2026 &middot;  0 comments
 
 [Photo: **Our Mill year in review**](https://www.peterbe.com/plog/our-mill-year-in-review)<br>
 September 16, 2026 &middot;  0 comments
-
-[Photo: **Beer koozie from exactly 15 years ago today**](https://www.peterbe.com/plog/beer-koozie-from-exactly-15-years-ago-today)<br>
-September 10, 2026 &middot;  0 comments
 <!-- /blog posts -->
