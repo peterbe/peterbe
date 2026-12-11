@@ -9,6 +9,12 @@ Latest silly side project: [Spot the Difference](https://spot-the-difference.pet
 ## Recent personal blog posts
 
 <!-- blog posts -->
+[Photo: **My side-project clorb now has ASCII art**](https://www.peterbe.com/plog/my-side-project-clorb-now-has-ascii-art)<br>
+December 11, 2026 &middot;  0 comments
+
+[**How to include a text file into a compiled Bun program**](https://www.peterbe.com/plog/how-to-include-a-text-file-into-a-compiled-bun-program)<br>
+December 11, 2026 &middot; [TypeScript](https://www.peterbe.com/oc-TypeScript), [Bun](https://www.peterbe.com/oc-Bun) 0 comments
+
 [Photo: **Feeding lemurs at The Haven Zoo**](https://www.peterbe.com/plog/feeding-lemurs-at-the-haven-zoo)<br>
 November 28, 2026 &middot;  0 comments
 
@@ -32,10 +38,4 @@ October 13, 2026 &middot;  0 comments
 
 [Photo: **Level 600 on Magic Sort**](https://www.peterbe.com/plog/level-600-on-magic-sort)<br>
 October 9, 2026 &middot;  0 comments
-
-[Photo: **Licorice Pizza - highly recommended movie**](https://www.peterbe.com/plog/licorice-pizza)<br>
-September 30, 2026 &middot;  0 comments
-
-[Photo: **Our Mill year in review**](https://www.peterbe.com/plog/our-mill-year-in-review)<br>
-September 16, 2026 &middot;  0 comments
 <!-- /blog posts -->
