@@ -9,6 +9,9 @@ Latest silly side project: [Spot the Difference](https://spot-the-difference.pet
 ## Recent personal blog posts
 
 <!-- blog posts -->
+[**AI for software engineers in two comics**](https://www.peterbe.com/plog/ai-for-software-engineers-in-two-comics)<br>
+December 18, 2026 &middot; [AI](https://www.peterbe.com/oc-AI) 0 comments
+
 [Photo: **My side-project clorb now has ASCII art**](https://www.peterbe.com/plog/my-side-project-clorb-now-has-ascii-art)<br>
 December 11, 2026 &middot;  0 comments
 
@@ -35,7 +38,4 @@ October 15, 2026 &middot;  0 comments
 
 [Photo: **Rocket launch morning show**](https://www.peterbe.com/plog/rocket-launch-morning-show)<br>
 October 13, 2026 &middot;  0 comments
-
-[Photo: **Level 600 on Magic Sort**](https://www.peterbe.com/plog/level-600-on-magic-sort)<br>
-October 9, 2026 &middot;  0 comments
 <!-- /blog posts -->
