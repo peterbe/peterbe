@@ -9,6 +9,9 @@ Latest silly side project: [Spot the Difference](https://spot-the-difference.pet
 ## Recent personal blog posts
 
 <!-- blog posts -->
+[Photo: **Stephen and me at Oak Point**](https://www.peterbe.com/plog/stephen-and-me-at-oak-point)<br>
+December 19, 2026 &middot;  0 comments
+
 [**AI for software engineers in two comics**](https://www.peterbe.com/plog/ai-for-software-engineers-in-two-comics)<br>
 December 18, 2026 &middot; [AI](https://www.peterbe.com/oc-AI) 0 comments
 
@@ -35,7 +38,4 @@ October 18, 2026 &middot;  0 comments
 
 [Photo: **bun check vs. tsc**](https://www.peterbe.com/plog/bun-check-vs-tsc)<br>
 October 15, 2026 &middot;  0 comments
-
-[Photo: **Rocket launch morning show**](https://www.peterbe.com/plog/rocket-launch-morning-show)<br>
-October 13, 2026 &middot;  0 comments
 <!-- /blog posts -->
