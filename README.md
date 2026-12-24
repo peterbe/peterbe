@@ -9,6 +9,9 @@ Latest silly side project: [Spot the Difference](https://spot-the-difference.pet
 ## Recent personal blog posts
 
 <!-- blog posts -->
+[Photo: **Stephen and me at Oak Point, SC**](https://www.peterbe.com/plog/stephen-and-me-at-oak-point-sc)<br>
+December 24, 2026 &middot;  0 comments
+
 [Photo: **Stephen and me at Oak Point**](https://www.peterbe.com/plog/stephen-and-me-at-oak-point)<br>
 December 19, 2026 &middot;  0 comments
 
@@ -35,7 +38,4 @@ October 22, 2026 &middot; [Bun](https://www.peterbe.com/oc-Bun), [JavaScript](ht
 
 [Photo: **Google search with Gemini is amazing**](https://www.peterbe.com/plog/google-search-with-gemini-is-amazing)<br>
 October 18, 2026 &middot;  0 comments
-
-[Photo: **bun check vs. tsc**](https://www.peterbe.com/plog/bun-check-vs-tsc)<br>
-October 15, 2026 &middot;  0 comments
 <!-- /blog posts -->
