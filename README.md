@@ -9,6 +9,9 @@ Latest silly side project: [Spot the Difference](https://spot-the-difference.pet
 ## Recent personal blog posts
 
 <!-- blog posts -->
+[Photo: **Home made gingerbread**](https://www.peterbe.com/plog/home-made-gingerbread)<br>
+December 24, 2026 &middot;  0 comments
+
 [Photo: **Stephen and me at Oak Point, SC**](https://www.peterbe.com/plog/stephen-and-me-at-oak-point-sc)<br>
 December 24, 2026 &middot;  0 comments
 
@@ -35,7 +38,4 @@ November 11, 2026 &middot;  0 comments
 
 [**describetime - A command line tool to say a date-time in different ways**](https://www.peterbe.com/plog/describetime)<br>
 October 22, 2026 &middot; [Bun](https://www.peterbe.com/oc-Bun), [JavaScript](https://www.peterbe.com/oc-JavaScript) 0 comments
-
-[Photo: **Google search with Gemini is amazing**](https://www.peterbe.com/plog/google-search-with-gemini-is-amazing)<br>
-October 18, 2026 &middot;  0 comments
 <!-- /blog posts -->
