@@ -15,9 +15,6 @@ December 24, 2026 &middot;  0 comments
 [Photo: **Stephen and me at Oak Point, SC**](https://www.peterbe.com/plog/stephen-and-me-at-oak-point-sc)<br>
 December 24, 2026 &middot;  0 comments
 
-[Photo: **Stephen and me at Oak Point**](https://www.peterbe.com/plog/stephen-and-me-at-oak-point)<br>
-December 19, 2026 &middot;  0 comments
-
 [**AI for software engineers in two comics**](https://www.peterbe.com/plog/ai-for-software-engineers-in-two-comics)<br>
 December 18, 2026 &middot; [AI](https://www.peterbe.com/oc-AI) 0 comments
 
@@ -38,4 +35,7 @@ November 11, 2026 &middot;  0 comments
 
 [**describetime - A command line tool to say a date-time in different ways**](https://www.peterbe.com/plog/describetime)<br>
 October 22, 2026 &middot; [Bun](https://www.peterbe.com/oc-Bun), [JavaScript](https://www.peterbe.com/oc-JavaScript) 0 comments
+
+[Photo: **Google search with Gemini is amazing**](https://www.peterbe.com/plog/google-search-with-gemini-is-amazing)<br>
+October 18, 2026 &middot;  0 comments
 <!-- /blog posts -->
