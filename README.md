@@ -9,6 +9,12 @@ Latest silly side project: [Spot the Difference](https://spot-the-difference.pet
 ## Recent personal blog posts
 
 <!-- blog posts -->
+[**Bun compile with --trim**](https://www.peterbe.com/plog/bun-compile-with-trim)<br>
+December 29, 2026 &middot; [TypeScript](https://www.peterbe.com/oc-TypeScript), [Bun](https://www.peterbe.com/oc-Bun) 0 comments
+
+[**Comparing bun build and bun compile in Bun 1.5.0**](https://www.peterbe.com/plog/comparing-bun-build-and-bun-compile-in-bun-1.5.0)<br>
+December 29, 2026 &middot; [TypeScript](https://www.peterbe.com/oc-TypeScript), [Bun](https://www.peterbe.com/oc-Bun) 0 comments
+
 [Photo: **Home made gingerbread**](https://www.peterbe.com/plog/home-made-gingerbread)<br>
 December 24, 2026 &middot;  0 comments
 
@@ -32,10 +38,4 @@ November 22, 2026 &middot; [macOS](https://www.peterbe.com/oc-macOS), [Bun](http
 
 [Photo: **Bee Happy**](https://www.peterbe.com/plog/bee-happy)<br>
 November 11, 2026 &middot;  0 comments
-
-[**describetime - A command line tool to say a date-time in different ways**](https://www.peterbe.com/plog/describetime)<br>
-October 22, 2026 &middot; [Bun](https://www.peterbe.com/oc-Bun), [JavaScript](https://www.peterbe.com/oc-JavaScript) 0 comments
-
-[Photo: **Google search with Gemini is amazing**](https://www.peterbe.com/plog/google-search-with-gemini-is-amazing)<br>
-October 18, 2026 &middot;  0 comments
 <!-- /blog posts -->
